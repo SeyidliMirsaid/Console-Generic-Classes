@@ -10,10 +10,12 @@ namespace Generic_GetEnumerator_Collection
         {
             // Non Generic Collections
             /* Non - generic collections accept data of any type. */
+            
             ArrayList nonGenericList = new ArrayList();
 
             // Generic Collection
             /* Generic collection accepts data of only one type */
+            
             List<string> studentList = new List<string>();
 
             studentList.Add("a");
